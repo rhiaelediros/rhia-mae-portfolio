@@ -6,7 +6,71 @@
   <meta name="description" content="Rhia Mae C. Elediros — Computer Science Student & Aspiring Game Developer.">
   <title>Project Archive · RE.</title>
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    .featured-project {
+      width: 100%;
+      overflow: hidden;
+      border: 1px solid rgba(255, 165, 50, 0.24);
+      border-radius: 18px;
+      background: #111111;
+      box-shadow: 0 8px 30px rgba(255, 122, 24, 0.08);
+    }
+
+    .featured-project-image {
+      display: block;
+      width: calc(100% - 36px);
+      height: auto;
+      margin: 18px 18px 0;
+      border-radius: 10px;
+    }
+
+    .featured-project-info {
+      padding: 28px 30px 30px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .featured-project-info .doc-type {
+      color: #ffb21c;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      margin-bottom: 12px;
+    }
+
+    .featured-project-info h2 {
+      margin-bottom: 14px;
+    }
+
+    .featured-project-info p {
+      color: var(--muted);
+      line-height: 1.8;
+      margin-bottom: 16px;
+    }
+
+    .featured-project-info .project-tech {
+      color: var(--text);
+      font-size: 14px;
+    }
+
+    .featured-project-info .open {
+      display: inline-block;
+      margin-top: 8px;
+    }
+
+    @media (max-width: 600px) {
+      .featured-project-image {
+        width: calc(100% - 20px);
+        margin: 10px 10px 0;
+      }
+
+      .featured-project-info {
+        padding: 22px 20px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
 <header class="site-header">
@@ -15,7 +79,9 @@
       <span class="logo-mark"><span>RE</span></span>
       <span></span>
     </a>
+
     <button class="menu-toggle" aria-label="Open navigation">☰</button>
+
     <nav>
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
@@ -36,75 +102,50 @@
         <div class="section-kicker">02 · Projects</div>
         <h1>Works in Progress.</h1>
       </div>
+
       <p>Project reports, presentations, documentation, and major outputs.</p>
     </div>
 
-    <div class="featured-project">
+    <article class="featured-project">
 
-      <!-- Project preview -->
-      <div class="featured-project-preview">
-        <div class="preview-glow"></div>
+      <img
+        class="featured-project-image"
+        src="FRONT%20page.jpg"
+        alt="ISkoolarLink Student Information and Enrollment System homepage"
+      >
 
-        <div class="preview-content">
-          <span class="preview-label">STUDENT INFORMATION SYSTEM</span>
-          <h2>ISkoolar<span>Link</span></h2>
-          <p>Connecting students and academic administration.</p>
-
-          <div class="preview-decoration">
-            <span class="preview-line"></span>
-            <span class="preview-line short"></span>
-            <span class="preview-line"></span>
-          </div>
-
-          <span class="preview-caption">PROJECT SHOWCASE · 2026</span>
-        </div>
-
-        <div class="preview-orbit orbit-one"></div>
-        <div class="preview-orbit orbit-two"></div>
-      </div>
-
-      <!-- Project information -->
       <div class="featured-project-info">
 
-        <div class="project-meta">
-          <span class="project-category">GROUP PROJECT</span>
-          <span class="project-type">WEB APPLICATION</span>
+        <div class="doc-type">
+          ACADEMIC PROJECT · COLLABORATIVE
         </div>
 
         <h2>ISkoolarLink</h2>
 
-        <p class="project-description">
+        <p>
           ISkoolarLink is a Student Information and Enrollment System
-          designed for Cavite State University – Silang Campus. It
-          provides a centralized platform where students can submit
-          enrollment applications, upload requirements, and monitor
-          their application progress, while administrators manage
-          student records, enrollment applications, and academic
-          information.
+          developed as a collaborative academic project. It is designed
+          to support student enrollment and academic information
+          management through a centralized platform for students
+          and administrators.
         </p>
 
-        <div class="project-technologies">
-          <span class="tech-tag">HTML</span>
-          <span class="tech-tag">CSS</span>
-          <span class="tech-tag">JavaScript</span>
-          <span class="tech-tag">Node.js</span>
-          <span class="tech-tag">Express.js</span>
-          <span class="tech-tag">MariaDB</span>
-        </div>
+        <p class="project-tech">
+          <strong>Technologies:</strong>
+          HTML, CSS, JavaScript, Node.js, Express, MariaDB
+        </p>
 
-        <div class="project-actions">
-          <a
-            class="project-button primary"
-            href="https://github.com/rhiaelediros/iskoolarlink"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            GitHub Repository ↗
-          </a>
-        </div>
+        <a
+          class="open"
+          href="https://github.com/rhiaelediros/iskoolarlink"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View Source Code ↗
+        </a>
 
       </div>
-    </div>
+    </article>
 
   </section>
 </main>
