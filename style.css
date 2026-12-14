@@ -108,21 +108,23 @@ background:#181818}
   background:linear-gradient(145deg,rgba(255,216,77,.6),transparent 30%,rgba(255,104,24,.45));
   z-index:-1;filter:blur(1px);
 }
-.profile-photo{
-  width: 370px;
-  height: 520px;
-  border-radius: 10px;
-  overflow: hidden;
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    min-width: 0;
 }
+
 .profile-photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
- 
-  background:
-    linear-gradient(135deg,#181818,#0c0c0c),
-    var(--gradient);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    background:
+        linear-gradient(135deg,#181818,#0c0c0c),
+        var(--gradient);
 }
 .photo-placeholder{display:grid;place-items:center;color:#74746f;text-align:center;padding:30px}
 .photo-placeholder strong{font-size:1.2rem;color:#aaa}
